@@ -10,8 +10,7 @@ I'm a beginner developer currently learning how to build things for the web. I'm
 ### 📚 Currently Learning
 
 **New Languages:**
-- Java
-- Python
+- React
 
 **Backend & Tools:**
 - Node.js
